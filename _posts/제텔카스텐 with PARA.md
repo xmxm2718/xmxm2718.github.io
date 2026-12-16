@@ -6,7 +6,7 @@ categories:
   - Blog
 tags:
   - Blog
-last_modified_at: 2024-08-29T08:06:00-05:00
+last_modified_at: 2026-12-16T08:06:00-05:00
 ---
 
 https://mybooklifestory.tistory.com/3
