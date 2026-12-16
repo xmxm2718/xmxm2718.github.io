@@ -1,4 +1,13 @@
-# 제텔카스텐 with PARA
+---
+title:  "제텔카스텐 with PARA"
+excerpt: "제텔카스텐과 PARA를 같이 쓰는 법에 대해서 정리"
+
+categories:
+  - Blog
+tags:
+  - Blog
+last_modified_at: 2024-08-29T08:06:00-05:00
+---
 
 https://mybooklifestory.tistory.com/3
 
